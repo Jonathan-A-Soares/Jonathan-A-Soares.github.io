@@ -1,435 +1,442 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#563d7c">
-    <meta name="msapplication-config" content="/docs/4.5/assets/img/favicons/browserconfig.xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Soares · Produtor rural, soldador e desenvolvedor</title>
+<meta name="description" content="Currículo e biografia de Jonathan A. Soares: produtor rural de café, soldador e desenvolvedor, com projetos de irrigação, energia solar, eletrônica, impressão 3D e software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eef2f1; --grid:#d9e2df; --ink:#12201c; --muted:#4d5e58;
+  --board:#0e6b50; --board-ink:#ffffff; --trace:#e6c34a; --line:#bccac5; --surface:#f8faf9;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1916; --grid:#16241f; --ink:#e8f0ed; --muted:#9db0a9;
+    --board:#3fbf94; --board-ink:#07140f; --line:#2b3f38; --surface:#15221e;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1916; --grid:#16241f; --ink:#e8f0ed; --muted:#9db0a9;
+  --board:#3fbf94; --board-ink:#07140f; --line:#2b3f38; --surface:#15221e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background-color:var(--paper);color:var(--ink);
+  font:400 1.0625rem/1.65 var(--body);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px;background-attachment:fixed;
+  overflow-wrap:anywhere;
+}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--board);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0}
+h2{font-size:clamp(1.5rem,3.6vw,2rem);font-weight:700;margin-bottom:1.25rem;padding-bottom:.6rem;border-bottom:3px solid var(--board)}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1rem;max-width:66ch}
 
-    <title>Jonathan Soares</title>
-    <link rel="shortcut icon" type="image/x-icon" href="image/icons/baseline_perm_identity_white_24dp.png" />
+/* topo */
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .bar{max-width:72rem;margin:0 auto;padding:.4rem 1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font:700 1.1rem var(--head);text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:1.2rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.top nav a{text-decoration:none;font-size:.95rem;color:var(--muted);padding:.5rem 0}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.pill{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.88rem;cursor:pointer}
+.pill:hover{border-color:var(--board)}
 
-    <link rel="stylesheet" href="./style/style.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj"
-        crossorigin="anonymous"></script>
-    <link rel="canonical" href="https://getbootstrap.com/docs/4.5/examples/carousel/">
-    <link href="/docs/4.5/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-    <link rel="apple-touch-icon" href="/docs/4.5/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
-    <link rel="icon" href="/docs/4.5/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
-    <link rel="icon" href="/docs/4.5/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
-    <link rel="manifest" href="/docs/4.5/assets/img/favicons/manifest.json">
-    <link rel="mask-icon" href="/docs/4.5/assets/img/favicons/safari-pinned-tab.svg" color="#563d7c">
-    <link rel="icon" href="/docs/4.5/assets/img/favicons/favicon.ico">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
-        integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-    <link rel="canonical" href="https://getbootstrap.com/docs/4.5/examples/album/">
-    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
-        crossorigin="anonymous"></script>
+/* layout de currículo */
+.cv{max-width:72rem;margin:0 auto;padding:1.5rem 1rem 3rem;display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;align-items:start}
+.side{position:sticky;top:5rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+.avatar{display:block;width:9rem;height:9rem;border-radius:50%;object-fit:cover;border:3px solid var(--board);box-shadow:6px 6px 0 var(--trace);margin-bottom:1.5rem}
+.side h1{font-size:2rem;font-weight:700;letter-spacing:-.02em}
+.role{color:var(--muted);margin:.6rem 0 0}
+.trace{display:block;width:100%;height:auto;margin:1rem 0;overflow:visible}
+.trace path{fill:none;stroke:var(--board);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.2s .3s ease-out forwards}
+.trace circle{fill:var(--surface);stroke:var(--board);stroke-width:3}
+.trace .pulse{fill:var(--trace);stroke:none}
+@keyframes draw{to{stroke-dashoffset:0}}
+.contact{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.5rem;font-size:.98rem}
+.contact span{display:block;font-size:.82rem;color:var(--muted)}
+.contact a{color:var(--board);font-weight:500;text-underline-offset:4px}
+.side .pill{width:100%;text-align:center;margin-top:.5rem}
 
-    <script src="./js/projet.js"></script>
-    <!-- Custom styles for this template -->
-    <link href="carousel.css" rel="stylesheet">
+main section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.75rem;margin-bottom:1.5rem}
+main section:last-child{margin-bottom:0}
+
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--board)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-.6rem;top:.45rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--surface);border:3px solid var(--board)}
+.when{font-size:.9rem;color:var(--muted)}
+.timeline h3{margin:.1rem 0 .35rem;font-size:1.12rem}
+.timeline p{margin-bottom:.4rem}
+.timeline ul{margin:.3rem 0 0;padding-left:1.2rem}
+.links a{margin-right:1rem;color:var(--board);font-weight:500;text-underline-offset:4px}
+
+.skills{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.skills li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.skills span:last-child{color:var(--muted);font-size:.95rem;text-align:right}
+
+/* projetos */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:var(--paper);padding:.4rem 1rem;border-radius:999px;font-size:.92rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--board);border-color:var(--board);color:var(--board-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.25rem}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--paper)}
+.thumb{display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;background:var(--grid);cursor:pointer;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.thumb:hover img{transform:scale(1.04)}
+.card .body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.tags span{border:1px solid var(--line);border-radius:4px;padding:0 .45rem}
+.card h3{font-size:1.1rem}
+.card h3 button{all:unset;cursor:pointer}
+.card h3 button:hover{text-decoration:underline;text-underline-offset:4px}
+.card h3 button:focus-visible{outline:3px solid var(--board);outline-offset:3px}
+.card p{margin:0;font-size:.95rem;color:var(--muted)}
+.open{margin-top:auto;align-self:flex-start;background:none;border:0;padding:.3rem 0;color:var(--board);font-weight:500;cursor:pointer;text-underline-offset:4px}
+.open:hover{text-decoration:underline}
+.page-tag{color:var(--board);border-color:var(--board)!important}
+
+/* janela de detalhes */
+dialog{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0;border-radius:12px;width:min(46rem,calc(100% - 1.5rem));max-height:calc(100dvh - 1.5rem);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(5,15,11,.6)}
+.dlg-close{position:absolute;top:.6rem;right:.6rem;z-index:2;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:1.3rem;line-height:1;cursor:pointer}
+.dlg-scroll{overflow-y:auto;overscroll-behavior:contain}
+.dlg-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--grid)}
+.dlg-body{padding:1.5rem}
+.dlg-body h2{border:0;padding:0;margin:.6rem 0 1rem;font-size:1.7rem}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem;margin:0 0 1.2rem;padding:1rem;background:var(--paper);border-radius:8px;border:1px solid var(--line)}
+.specs dt{color:var(--muted)}
+.specs dd{margin:0;font-weight:500}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(7rem,1fr));gap:.5rem;margin:0 0 1.2rem}
+.gallery a{aspect-ratio:4/3;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:block}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:8px;font-weight:500;text-decoration:none;border:2px solid var(--board);background:var(--board);color:var(--board-ink)}
+.btn:hover{filter:brightness(1.1)}
+.btn.soon{background:transparent;color:var(--muted);border:2px dashed var(--line);cursor:not-allowed;filter:none}
+
+footer{max-width:72rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font-size:.9rem}
+
+@media (max-width:860px){
+  .cv{grid-template-columns:1fr;gap:1.25rem;padding-top:1rem}
+  .side{position:static;display:grid;grid-template-columns:auto 1fr;column-gap:1.25rem;align-items:center}
+  .avatar{width:6.5rem;height:6.5rem;margin:0;box-shadow:4px 4px 0 var(--trace)}
+  .side .head{min-width:0}
+  .side .rest{grid-column:1/-1;margin-top:1rem}
+  .side h1{font-size:1.6rem}
+}
+@media (max-width:520px){
+  body{font-size:1rem}
+  main section{padding:1.25rem}
+  .skills li{flex-direction:column;gap:.1rem}
+  .skills span:last-child{text-align:left}
+  .grid{grid-template-columns:1fr}
+  .dlg-body{padding:1.1rem}
+  dialog{width:calc(100% - .75rem);max-height:calc(100dvh - .75rem)}
+}
+@media (prefers-reduced-motion:reduce){
+  .trace path{animation:none;stroke-dashoffset:0}
+  html{scroll-behavior:auto}
+  .thumb img{transition:none}
+}
+@media print{
+  *{background:#fff!important;color:#111!important;box-shadow:none!important}
+  body{background-image:none;font-size:11pt}
+  header.top,.filters,.open,.pill,.trace,dialog,.avatar{display:none!important}
+  .cv{display:block;padding:0}
+  .side,main section{border:0;padding:0;margin-bottom:1rem;position:static}
+  .grid{grid-template-columns:1fr 1fr}
+  .card{break-inside:avoid}
+  .thumb{display:none}
+  a{text-decoration:none}
+}
+</style>
 </head>
-
 <body>
 
-    <header>
-        <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
-            <a class="navbar-brand" href="#">Jonathan Soares </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
-                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#inicio">Jonathan Soares</a>
+    <button class="pill" id="theme" type="button" aria-label="Alternar tema claro e escuro">Tema</button>
+    <nav aria-label="Principal">
+      <a href="#perfil">Perfil</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacao">Formação</a>
+      <a href="#eventos">Eventos</a>
+    </nav>
+  </div>
+</header>
 
+<div class="cv" id="inicio">
+  <aside class="side">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/43283993?s=400" alt="Foto de Jonathan Soares" width="144" height="144">
+    <div class="head">
+      <h1>Jonathan A. Soares</h1>
+      <p class="role">Produtor rural, soldador e desenvolvedor</p>
+    </div>
+    <div class="rest">
+      <svg class="trace" viewBox="0 0 280 24" aria-hidden="true">
+        <path d="M6 12 H80 L98 4 H150 L166 20 H225 L238 12 H266"/>
+        <circle cx="6" cy="12" r="4"/>
+        <circle cx="274" cy="12" r="5" class="pulse"/>
+      </svg>
+      <ul class="contact">
+        <li><span>Email</span><a href="mailto:jonathanamericosoares@gmail.com">jonathanamericosoares@gmail.com</a></li>
+        <li><span>Telefone</span><a href="tel:+5535992335169">+55 (35) 99233-5169</a></li>
+        <li><span>GitHub</span><a href="https://github.com/Jonathan-A-Soares">Jonathan-A-Soares</a></li>
+        <li><span>Local</span>Minas Gerais, Brasil</li>
+      </ul>
+      <button class="pill" type="button" onclick="window.print()">Imprimir ou salvar em PDF</button>
+    </div>
+  </aside>
 
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <ul class="navbar-nav mr-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link " href="#Sobre">Sobre Mim </a>
-                    </li>
-                    <li class="nav-item">
-
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
-                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                            Projetos
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <a class="dropdown-item" href="https://github.com/Jonathan-A-Soares">GitHub</a>
-                            <div class="dropdown-divider "></div>
-                            <a class="dropdown-item " href="#Projetos">Projetos Principais</a>
-                        </div>
-                    </li>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#Eventos">Eventos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#Formação">Formação </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#Contato">Contato</a>
-                    </li>
-
-                </ul>
-
-            </div>
-        </nav>
-
-
-    </header>
-
-    <!-- <section id="Home">
-        <div style=" margin-top: rem; ">
-            <div class="card bg-dark text-white">
-                <img src="./image/slides/Screenshot_1921.png" height=" 550px" class="card-img" alt="...">
-                <div class="card-img-overlay">
-                    <h1 class="card-title" style="margin-top: 10rem; margin-left:4rem ;">Bem Vindo meu Portifolio</h1>
-                    <h3 class="card-text" style="margin-left:5rem">Sou progamador, Designer 3d. </h3>
-
-                </div>
-            </div>
-        </div>
-    </section> -->
-
-    <section id="Sobre">
-        <br> <br>
-
-
-        <div style="text-align: center; max-width: 700px; margin: auto; font-size: 15px;">
-
-            <img src="https://avatars.githubusercontent.com/u/43283993?s=400&u=8ec887a83e918c418952a908e3f8b93f4cebe0cf&v=4"
-                name="aboutme" width="200" height="200" style="border-radius: 50%;" class="img-circle"></a>
-            <h1 class="media-heading">Jonathan A. Soares</h1>
-            <p> <strong> Bio: </strong><br>
-                Olá tenho 19 anos e sou estudante de Engenharia Eletrônica e de Telecomunicações na Universidade Federal
-                de Uberlândia, em Patos de Minas, MG. Sou um desenvolvedor júnior brasileiro, apaixonado por
-                programação, engenharia eletrônica, engenharia de software e modelagem 3D. Busco aplicar meu
-                conhecimento em projetos práticos e colaborativos enquanto continuo a aprender e crescer na área de
-                tecnologia. Meu portfólio reflete meu comprometimento com a excelência e minha paixão por soluções
-                inovadoras. Estou aberto a novas oportunidades e desafios para contribuir para um mundo mais
-                tecnologicamente avançado.</p>
-        </div>
+  <main>
+    <section id="perfil">
+      <h2>Perfil</h2>
+      <p>Sou produtor rural, soldador e desenvolvedor em Minas Gerais. Cuido de uma lavoura com mais de 30 mil pés de café e de um viveiro que já produziu mais de 100 mil mudas.</p>
+      <p>O que a lavoura precisa, eu construo: sistema de irrigação, usina solar, estação meteorológica e implementos para trator. Para isso uso solda, eletrônica e programação.</p>
+      <p>Meus primeiros projetos foram em 2018, em feiras de ciência e tecnologia da ETE FMC. De lá para cá, passei por impressão 3D, Arduino, aplicativos e sistemas embarcados.</p>
     </section>
 
-    <section id="Experiencias">
-        <hr class="featurette-divider">
-
-
-        <div class="container marketing">
-            <h1 style="text-align: center; margin-top:-15px; margin-bottom: 30px; font-size: 60px;">Experiencias</h1>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th scope="col"></th>
-                        <th scope="col">Conhecimentos</th>
-
-                        <th scope="col">Progamas familiarizados</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row"></th>
-                        <td>C/C++ / Python / Java  </td>
-
-                        <td> Visual Studio Code / Arduino Ide / NetBeans</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"></th>
-                        <td>Html5 / Css3 / JavaScript</td>
-
-                        <td> Visual Studio Code</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"></th>
-                        <td>Modelagem 3d</td>
-
-                        <td> Fusion 360 / SketchUp</td>
-                    </tr>
-                    
-                    <tr>
-                        <th scope="row"></th>
-                        <td>Arduino / Eletronica  </td>
-
-                        <td>Arduino Ide / Tinkercad/ Proteus 8.9</td>
-                    </tr>
-                    
-                    <tr>
-                        <th scope="row"></th>
-                        <td>Design UI</td>
-
-                        <td>Figma / Adobe Xd</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"></th>
-                        <td>Android Java / Kotlin</td>
-
-                        <td>Android Studio</td>
-                    </tr>
-                </tbody>
-            </table>
-
+    <section id="atuacao">
+      <h2>Atuação</h2>
+      <ul class="timeline">
+        <li>
+          <h3>Produtor rural</h3>
+          <p>Produção de café com mais de 30 mil pés.</p>
+          <ul>
+            <li>Viveiro de mudas de café com mais de 100 mil mudas produzidas.</li>
+            <li>Sistema de irrigação e usina solar construídos por mim.</li>
+            <li>Estação meteorológica própria para acompanhar o clima da lavoura.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Soldador</h3>
+          <p>Fabricação de implementos e equipamentos, como a pá carregadeira traseira para trator.</p>
+        </li>
+        <li>
+          <h3>Eletrônica e desenvolvimento</h3>
+          <p>Projetos com Arduino, impressão 3D, modelagem no Fusion 360 e software, além de participação em feiras de ciência.</p>
+        </li>
+      </ul>
     </section>
 
-    <section id="Projetos">
-        <hr class="featurette-divider">
-        <h1 style="text-align: center; margin-top:-15px; margin-bottom: 30px; font-size: 60px;">Principais Projetos</h1>
-
-        <div class="row d-flex justify-content-around " id="limit_project">
-
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-85">
-                    <img src="./image/projetos/3D Printer 1V.jpg" class="card-img-top  w-85 h-45" alt="...">
-                    <div class="card-body">
-                        <h5><a href="3dPrinter.html" class="card-title pointer">Impressora 3D Alpha Alpha Beta</a></h5>
-                        <p class="card-text">Desenvolvi uma impressora 3D CoreXY Beta com meu próprio design criado no
-                            Fusion 360. A montagem foi realizada com a utilização de uma controladora Arduino Mega2560 e
-                            uma controladora RAMPS 1.4. </p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="3dPrinter.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-85">
-                    <img src="./image/projetos/Alpha V1 Model3d.jpg" class="card-img-top w-85 h-45" alt="...">
-                    <div class="card-body">
-                        <h5><a href="3dPrinterV1.html" class="card-title pointer">Impressora 3D Alpha Alpha V1</a></h5>
-                        <p class="card-text">Desenvolvi um modelo para a impressora 3D Alpha v1 com o objetivo de
-                            atualizá-la da versão Alpha beta para Alpha V1.<br><br><br></p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="3dPrinterV1.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-85">
-                    <img src="./image/projetos/car.png" class="card-img-top  w-85 h-45" alt="...">
-                    <div class="card-body">
-                        <h5><a href="Fecete.html" class="card-title pointer">Vector Carro Eletrico. Fecete 2018</a></h5>
-                        <p class="card-text">Projeto desenvolvido para Feira de Ciências e Tecnologia organizada
-                            pela
-                            ETE FMC, Desenvolvido por Jonathan Americo
-                            Soares, Julio Nunes Avelar, Mateus Vinicius Dutra.</p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="Fecete.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-55">
-                    <img src="./image/projetos/papersound.jpg" class="card-img-top  w-85 h-45" alt="...">
-                    <div class="card-body">
-                        <h5><a href="Projete.html" class="card-title pointer">Paper Sound Rede Social. Projete 2019</a></h5>
-                        <p class="card-text">Projeto desenvolvido para Feira de Ciências e Tecnologia organizada
-                            pela
-                            ETE FMC, Desenvolvido por Jonathan Americo
-                            Soares, Julio Nunes Avelar, Mateus Vinicius Dutra.</p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="Projete.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-85 ">
-                    <img src="./image/projetos/QyrcodeCrip.png" class="card-img-top w-85 h-45" alt="...">
-                    <div class="card-body ">
-                        <h5><a href="QrCode.html" class="card-title pointer">Gerador de QrCode Criptografado</a></h5>
-                        <p class="card-text">Desenvolvi um projeto que tem como objetivo criar códigos QR
-                            criptografados, bem como realizar a leitura e descriptografia desses códigos para fins de
-                            uso geral.</p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="QrCode.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-4 d-flex justify-content-around">
-                <div class="card mb-3 w-85">
-                    <img src="image/projetos/gprss.png" class="card-img-top  w-85 h-45" alt="...">
-                    <div class="card-body">
-                        <h5><a href="Rastreador.html" class="card-title pointer">Acompanhamento Veicular: Rastreamento por GPRS, GSM e
-                                SMS</a></h5>
-                        <p class="card-text">Desenvolvi um projeto que conclui o envio de SMS para o módulo SIM800L, que
-                            por sua vez retorna a localização em latitude e longitude.</p>
-                        <p class="card-text"><small class="text-muted">Última atualização 19 set 2023</small></p>
-                        <a target="_blank" href="Rastreador.html" class="btn btn-primary">Ver Mais Detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <p>Toque em um projeto para ler os detalhes. Alguns têm página própria.</p>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar projetos"></div>
+      <div class="grid" id="projects"></div>
+      <p style="margin:1.5rem 0 0"><a href="https://github.com/Jonathan-A-Soares" style="color:var(--board);font-weight:500">Veja todos os repositórios no GitHub</a></p>
     </section>
 
-    <section id="Eventos">
-        <br>
-
-
-        <hr class="featurette-divider">
-        <h1 style="text-align: center; margin-top:-15px; margin-bottom: 30px; font-size: 60px;">Eventos</h1>
-        <div id="limit_project">
-            <div class="card-group">
-                <div class="card">
-                    <img src="./image/projetos/Projete.jpg" class="card-img-top imgevent " alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title"><a class="stretched-link" target="_blank"
-                                href="https://www.etefmc.com.br/noticia-04-10-2019-projete-edicao-especial-comemorativa-aos-60-anos-da-ete-fmc">
-                                PROJETE</a> – Edição Especial ETE FMC – 60 Anos.</h5>
-                        <p class="card-text">Feira de Ciências e Tecnologia organizada pela ETE FMC. Apresentando
-                            Projeto
-                            Paper Sound.</p>
-                        <p class="card-text"><small class="text-muted">03 de outubro 2019</small></p>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="./image/projetos/Fecete.jpg" class="card-img-top imgevent" alt="...">
-                    <div class="card-body">
-
-                        <h5 class="card-title"><a class="stretched-link" target="_blank"
-                                href="https://www.etefmc.com.br/noticia-09-10-2018-semana-da-eletronica-2018">
-                                FECETE</a> -
-                            Feira de Ciências e Tecnologia.</h5>
-                        <p class="card-text">Feira de Ciências e Tecnologia organizada pela ETE FMC. Apresentado projeto
-                            Vector Carro Eletrico.</p>
-                        <br>
-                        <p class="card-text"><small class="text-muted">02 a 07 de outubro 2018</small></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="skills" id="skills"></ul>
     </section>
 
-    <section id="Formação">
-
-        <hr class="featurette-divider">
-        <h1 style="text-align: center; margin-top:-15px; margin-bottom: 30px; font-size: 60px;">Formação</h1>
-
-        <div id="limit_curso">
-            <div class="row">
-                <div class="col-sm-6">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">Ensino Medio</h5>
-                            <p class="card-text">Cursado Ensino Medio na<br> Escola Estadual Dr. Lauro Corrêa do Amaral. <br><br>
-                            </p>
-                            <p class="card-text"><small class="text-muted">Jan 2020 a Dez 2022 (Certificado não
-                                    disponivel no momento)</small></p>
-                            <a target="_blank"
-                                href="https://drive.google.com/file/d/1HRp06pRt1sskkmI5-Vb-4NVVaxwDTwn1/view?usp=sharing"
-                                class="btn btn-outline-primary disabled">Ver Certificado</a>
-                            <a target="_blank"
-                                href="https://www.mg.gov.br/instituicao_unidade/escola-estadual-dr-lauro-correa-do-amaral"
-                                class="btn btn-outline-primary">Escola</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">Graduação em Engenharia Eletrônica</h5>
-                            <p class="card-text">Cursando Engenharia Eletrônica e de Telecomunicações: Bacharelado -
-                                Integral - Campus Patos de Minas </p>
-                                <p class="card-text"><small class="text-muted">Jul 2023 a ≈ Jul 2028 </small></p>
-                            <a target="_blank" href="" class="btn btn-outline-primary disabled">Ver Certificado</a>
-                            <a target="_blank"
-                                href="http://www.feelt.ufu.br/graduacao/engenharia-eletronica-e-de-telecomunicacoes-patos-de-minas"
-                                class="btn btn-outline-primary">Curso</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-sm-6">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">Informatica e Manutençao Computadores</h5>
-                            <ul>
-                                <li>52 Aulas</li>
-                                <li>13h 23m Carga Horaria</li>
-                            </ul>
-                            <p class="card-text">Realizado na <a href="https://www.udemy.com"> Udemy</a><br>Curso
-                                Profissionalizante de Montagem e Manutenção de Computadores.</p>
-                            <a target="_blank"
-                                href="https://www.udemy.com/certificate/UC-d50a721c-d592-44b0-8150-d32cbe5a78be/"
-                                class="btn btn-outline-primary ">Ver Certificado</a>
-                            <a target="_blank"
-                                href="https://www.udemy.com/course/curso-profissionalizante-de-montagem-e-manutencao-de-pc/"
-                                class="btn btn-outline-primary">Curso</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">JavaScript e jQuery</h5>
-                            <ul>
-                                <li>25 Aulas</li>
-                                <li>1h Carga Horaria</li>
-                            </ul>
-                            <p> Realizado na <a href="https://www.udemy.com"> Udemy</a> <br>
-                                Curso rápido para aprender sobre jQuery <br><br></p>
-                            <a target="_blank"
-                                href="https://drive.google.com/file/d/1HRp06pRt1sskkmI5-Vb-4NVVaxwDTwn1/view?usp=sharing"
-                                class="btn btn-outline-primary">Ver Certificado</a>
-                            <a target="_blank" href="https://www.udemy.com/course/introducao-ao-jquery/"
-                                class="btn btn-outline-primary">Curso</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="formacao">
+      <h2>Formação</h2>
+      <ul class="timeline">
+        <li>
+          <span class="when">Jan 2020 a dez 2022</span>
+          <h3>Ensino Médio</h3>
+          <p>Escola Estadual Dr. Lauro Corrêa do Amaral.</p>
+          <p class="links"><a href="https://drive.google.com/file/d/1HRp06pRt1sskkmI5-Vb-4NVVaxwDTwn1/view?usp=sharing">Certificado</a><a href="https://www.mg.gov.br/instituicao_unidade/escola-estadual-dr-lauro-correa-do-amaral">Escola</a></p>
+        </li>
+        <li>
+          <span class="when">Udemy · 52 aulas · 13h23</span>
+          <h3>Montagem e manutenção de computadores</h3>
+          <p>Curso profissionalizante de montagem e manutenção de PCs.</p>
+          <p class="links"><a href="https://www.udemy.com/certificate/UC-d50a721c-d592-44b0-8150-d32cbe5a78be/">Certificado</a><a href="https://www.udemy.com/course/curso-profissionalizante-de-montagem-e-manutencao-de-pc/">Curso</a></p>
+        </li>
+        <li>
+          <span class="when">Udemy · 25 aulas · 1h</span>
+          <h3>JavaScript e jQuery</h3>
+          <p>Curso rápido de introdução ao jQuery.</p>
+          <p class="links"><a href="https://drive.google.com/file/d/1HRp06pRt1sskkmI5-Vb-4NVVaxwDTwn1/view?usp=sharing">Certificado</a><a href="https://www.udemy.com/course/introducao-ao-jquery/">Curso</a></p>
+        </li>
+      </ul>
     </section>
 
-    <section id="Contato">
-        <hr class="featurette-divider">
-        <h1 style="text-align: center; margin-top:-15px; margin-bottom: 30px; font-size: 60px;">Contato</h1>
-
-        <div id="form">
-
-            <form>
-
-                <p>Email: <a href="mailto:jonathanamericosoares@gmail.com">jonathanamericosoares@gmail.com</a>
-                </p>
-                <!-- <p>Twitter: <a href="https://twitter.com/bruxobum1">@bruxobum1</a></p> -->
-                <p>GitHub: <a href="https://github.com/Jonathan-A-Soares">Jonathan-A-Soares</a> </p>
-                <p>Telefone: +55 (35) 99233-5169</p>
-            </form>
-
-        </div>
+    <section id="eventos">
+      <h2>Eventos</h2>
+      <ul class="timeline">
+        <li>
+          <span class="when">3 de outubro de 2019</span>
+          <h3><a href="https://www.etefmc.com.br/noticia-04-10-2019-projete-edicao-especial-comemorativa-aos-60-anos-da-ete-fmc">PROJETE, edição de 60 anos da ETE FMC</a></h3>
+          <p>Feira de Ciências e Tecnologia da ETE FMC, onde apresentei o projeto Paper Sound.</p>
+        </li>
+        <li>
+          <span class="when">2 a 7 de outubro de 2018</span>
+          <h3><a href="https://www.etefmc.com.br/noticia-09-10-2018-semana-da-eletronica-2018">FECETE, Feira de Ciências e Tecnologia</a></h3>
+          <p>Apresentei o projeto Vector, um carro elétrico.</p>
+        </li>
+      </ul>
     </section>
+  </main>
+</div>
 
-    <!-- FOOTER -->
-    <footer class="container" id="footer">
-        <p class="float-right"><a href="#">Back to top</a></p>
-        <p>Site desenvolvido por <a href="https://github.com/Jonathan-A-Soares">Jonathan-A-Soares.</a></p>
-    </footer>
+<footer>© <span id="year"></span> Jonathan A. Soares</footer>
 
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <button class="dlg-close" id="dlg-close" type="button" aria-label="Fechar">×</button>
+  <div class="dlg-scroll" id="dlg-content"></div>
+</dialog>
 
+<script>
+/* ============ EDITE AQUI ============
+   Para adicionar um projeto, copie um bloco { ... } e cole no início da lista PROJECTS.
+   title   nome do projeto
+   desc    texto curto que aparece no cartão e na janela
+   tags    categorias (viram os filtros automaticamente)
+   img     foto de capa: link (https://...) ou caminho no repositório (image/projetos/foto.jpg).
+           A foto é recortada sozinha. Deixe "" para mostrar uma imagem de exemplo.
+   fotos   opcional, mais fotos: ["link1", "link2"] (aparecem na janela de detalhes)
+   details opcional, parágrafos extras: ["texto 1", "texto 2"] (aparecem na janela)
+   specs   opcional, dados técnicos: [["Potência", "7,5 kW"], ["Módulos", "12"]]
+   link    página dedicada ou GitHub. Deixe "" se não houver.
+   soon    true mostra o botão "Acessar, em breve" desativado (use enquanto não estiver online)
+   year    opcional */
+const PROJECTS = [
+  { title: "Estação meteorológica", year: "2026", soon: true,
+    desc: "Estação meteorológica que desenvolvi e concluí agora. O acesso online ainda não está no ar.",
+    specs: [["Situação", "Concluída, ainda não online"]],
+    img: "", fotos: [], link: "", tags: ["Eletrônica", "Agro", "Software"] },
+  { title: "Sistema de irrigação",
+    desc: "Sistema de irrigação que construí para a lavoura.",
+    img: "", fotos: [], link: "", tags: ["Agro", "Eletrônica"] },
+  { title: "Usina solar",
+    desc: "Usina solar que construí, com 12 módulos e 7,5 kW de potência.",
+    specs: [["Módulos", "12"], ["Potência", "7,5 kW"]],
+    img: "", fotos: [], link: "", tags: ["Energia", "Agro"] },
+  { title: "Pá carregadeira traseira para trator",
+    desc: "Implemento que fabriquei e soldei para trator, com caçamba de 220 L e capacidade de 660 kg.",
+    specs: [["Caçamba", "220 L"], ["Capacidade", "660 kg"]],
+    img: "", fotos: [], link: "", tags: ["Soldagem", "Agro"] },
+  { title: "Viveiro de mudas de café",
+    desc: "Viveiro que construí e que já produziu mais de 100 mil mudas de café.",
+    specs: [["Produção", "Mais de 100 mil mudas"]],
+    img: "", fotos: [], link: "", tags: ["Agro"] },
+  { title: "Impressora 3D Alpha Beta (CoreXY)", year: "2023",
+    desc: "Impressora 3D CoreXY com design próprio, modelada no Fusion 360 e montada com Arduino Mega 2560 e controladora RAMPS 1.4.",
+    specs: [["Tipo", "CoreXY"], ["Controle", "Arduino Mega 2560 e RAMPS 1.4"], ["Modelagem", "Fusion 360"]],
+    img: "image/projetos/3D Printer 1V.jpg", link: "3dPrinter.html", tags: ["Impressão 3D", "Eletrônica"] },
+  { title: "Impressora 3D Alpha V1", year: "2023",
+    desc: "Novo modelo criado para atualizar a impressora da versão Alpha Beta para a Alpha V1.",
+    img: "image/projetos/Alpha V1 Model3d.jpg", link: "3dPrinterV1.html", tags: ["Impressão 3D"] },
+  { title: "Gerador de QR Code criptografado",
+    desc: "Cria QR Codes criptografados e também faz a leitura e a descriptografia deles para uso geral.",
+    img: "image/projetos/QyrcodeCrip.png", link: "QrCode.html", tags: ["Software"] },
+  { title: "Rastreador veicular por GPRS, GSM e SMS",
+    desc: "Um SMS enviado ao módulo SIM800L faz o dispositivo responder com a localização em latitude e longitude.",
+    specs: [["Módulo", "SIM800L"], ["Comunicação", "GPRS, GSM e SMS"]],
+    img: "image/projetos/gprss.png", link: "Rastreador.html", tags: ["Eletrônica", "Software"] },
+  { title: "Paper Sound, rede social", year: "2019",
+    desc: "Projeto apresentado na PROJETE 2019, feira da ETE FMC. Feito com Júlio Nunes Avelar e Mateus Vinícius Dutra.",
+    img: "image/projetos/papersound.jpg", link: "Projete.html", tags: ["Software", "Feiras"] },
+  { title: "Vector, carro elétrico", year: "2018",
+    desc: "Projeto apresentado na FECETE 2018, feira da ETE FMC. Feito com Júlio Nunes Avelar e Mateus Vinícius Dutra.",
+    img: "image/projetos/car.png", link: "Fecete.html", tags: ["Eletrônica", "Feiras"] }
+];
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script>
-        window.jQuery || document.write('<script src="/docs/4.5/assets/js/vendor/jquery.slim.min.js"><\/script>')
-    </script>
-    <script src="/docs/4.5/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
-        crossorigin="anonymous"></script>
+const SKILLS = [
+  ["Soldagem", "Fabricação de máquinas e implementos"],
+  ["Energia solar", "Usina fotovoltaica"],
+  ["Irrigação e agricultura", "Café e viveiro de mudas"],
+  ["Arduino e eletrônica", "Arduino IDE, Tinkercad, Proteus"],
+  ["Modelagem 3D", "Fusion 360, SketchUp"],
+  ["C, C++, Python, Java", "VS Code, NetBeans"],
+  ["HTML5, CSS3, JavaScript", "VS Code"],
+  ["Android com Java e Kotlin", "Android Studio"],
+  ["Design de interface", "Figma, Adobe XD"]
+];
 
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
+$("#skills").innerHTML = SKILLS.map(([a, b]) => `<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join("");
 
+function placeholder(title) {
+  const t = esc(title).slice(0, 38);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#dbe7e3"/><g stroke="#b3c6c0">${Array.from({length: 13}, (_, i) => `<path d="M${i*32} 0V300"/>`).join("")}${Array.from({length: 10}, (_, i) => `<path d="M0 ${i*32}H400"/>`).join("")}</g><path d="M40 210H150L175 170H260L285 230H360" fill="none" stroke="#0e6b50" stroke-width="5" stroke-linecap="round"/><text x="200" y="120" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#4d5e58">Foto de exemplo</text><text x="200" y="262" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#4d5e58">${t}</text></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+function imgTag(p, cls) {
+  const ph = placeholder(p.title);
+  const src = p.img ? encodeURI(p.img) : ph;
+  return `<img ${cls ? `class="${cls}"` : ""} src="${src}" alt="${p.img ? "" : "Foto de exemplo"}" loading="lazy" onerror="this.onerror=null;this.src=this.dataset.ph" data-ph="${esc(ph)}">`;
+}
+
+let current = [];
+function renderProjects(filter) {
+  current = PROJECTS.filter(p => !filter || p.tags.includes(filter));
+  $("#projects").innerHTML = current.map((p, i) => `
+    <article class="card">
+      <button class="thumb" type="button" data-i="${i}" tabindex="-1" aria-hidden="true">${imgTag(p)}</button>
+      <div class="body">
+        <div class="tags">${p.year ? `<span>${esc(p.year)}</span>` : ""}${p.tags.map(t => `<span>${esc(t)}</span>`).join("")}${p.link ? `<span class="page-tag">Página própria</span>` : ""}</div>
+        <h3><button type="button" data-i="${i}">${esc(p.title)}</button></h3>
+        <p>${esc(p.desc)}</p>
+        <button class="open" type="button" data-i="${i}">Ler detalhes</button>
+      </div>
+    </article>`).join("");
+}
+
+const dlg = $("#dlg");
+function openProject(i) {
+  const p = current[i]; if (!p) return;
+  const specs = (p.specs || []).length ? `<dl class="specs">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : "";
+  const fotos = (p.fotos || []).length ? `<div class="gallery">${p.fotos.map(f => `<a href="${esc(f)}" target="_blank" rel="noopener"><img src="${encodeURI(f)}" alt="" loading="lazy"></a>`).join("")}</div>` : "";
+  const extra = (p.details || []).map(t => `<p>${esc(t)}</p>`).join("");
+  const action = p.soon ? `<span class="btn soon" aria-disabled="true">Acessar, em breve</span>`
+    : p.link ? `<a class="btn" href="${esc(p.link)}">Abrir página do projeto</a>` : "";
+  $("#dlg-content").innerHTML = `
+    ${imgTag(p, "dlg-img")}
+    <div class="dlg-body">
+      <div class="tags">${p.year ? `<span>${esc(p.year)}</span>` : ""}${p.tags.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+      <h2 id="dlg-title">${esc(p.title)}</h2>
+      <p>${esc(p.desc)}</p>${extra}${specs}${fotos}${action}
+    </div>`;
+  $("#dlg-content").scrollTop = 0;
+  dlg.showModal();
+}
+$("#projects").addEventListener("click", e => {
+  const b = e.target.closest("[data-i]"); if (b) openProject(+b.dataset.i);
+});
+$("#dlg-close").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+const tags = [...new Set(PROJECTS.flatMap(p => p.tags))];
+const filters = $("#filters");
+filters.innerHTML = ["Todos", ...tags].map((t, i) => `<button class="chip" type="button" aria-pressed="${i === 0}" data-tag="${i ? esc(t) : ""}">${esc(t)}</button>`).join("");
+filters.addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  filters.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+  renderProjects(b.dataset.tag);
+});
+renderProjects("");
+
+$("#year").textContent = new Date().getFullYear();
+
+const root = document.documentElement;
+try { const s = localStorage.getItem("theme"); if (s) root.dataset.theme = s; } catch (e) {}
+$("#theme").addEventListener("click", () => {
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+  try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+});
+</script>
 </body>
-
 </html>
