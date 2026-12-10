@@ -310,45 +310,106 @@ footer{max-width:72rem;margin:0 auto;padding:0 1rem 2rem;color:var(--muted);font
    soon    true mostra o botão "Acessar, em breve" desativado (use enquanto não estiver online)
    year    opcional */
 const PROJECTS = [
-  { title: "Estação meteorológica", year: "2026", soon: true,
+  {
+    title: "Estação meteorológica",
+    year: "2026",
+    soon: true,
     desc: "Estação meteorológica que desenvolvi e concluí agora. O acesso online ainda não está no ar.",
     specs: [["Situação", "Concluída, ainda não online"]],
-    img: "", fotos: [], link: "", tags: ["Eletrônica", "Agro", "Software"] },
-  { title: "Sistema de irrigação",
+    img: "image/projetos/estacao.jpeg",
+    fotos: ["image/projetos/estacao.jpeg"],
+    link: "",
+    tags: ["Eletrônica", "Agro", "Software"]
+  },
+  {
+    title: "Sistema de irrigação",
     desc: "Sistema de irrigação que construí para a lavoura.",
-    img: "", fotos: [], link: "", tags: ["Agro", "Eletrônica"] },
-  { title: "Usina solar",
+    img: "image/projetos/Irrigacao.jpeg",
+    fotos: ["image/projetos/Irrigacao.jpeg"],
+    link: "",
+    tags: ["Agro", "Eletrônica"]
+  },
+  {
+    title: "Usina solar",
     desc: "Usina solar que construí, com 12 módulos e 7,5 kW de potência.",
     specs: [["Módulos", "12"], ["Potência", "7,5 kW"]],
-    img: "", fotos: [], link: "", tags: ["Energia", "Agro"] },
-  { title: "Pá carregadeira traseira para trator",
+    img: "image/projetos/usinaSolare.jpeg",
+    fotos: ["image/projetos/usinaSolare.jpeg"],
+    link: "",
+    tags: ["Energia", "Agro"]
+  },
+  {
+    title: "Pá carregadeira traseira para trator",
     desc: "Implemento que fabriquei e soldei para trator, com caçamba de 220 L e capacidade de 660 kg.",
     specs: [["Caçamba", "220 L"], ["Capacidade", "660 kg"]],
-    img: "", fotos: [], link: "", tags: ["Soldagem", "Agro"] },
-  { title: "Viveiro de mudas de café",
+    img: "image/projetos/PaTraseira.jpeg",
+    fotos: ["image/projetos/PaTraseira.jpeg"],
+    link: "",
+    tags: ["Soldagem", "Agro"]
+  },
+  {
+    title: "Viveiro de mudas de café",
     desc: "Viveiro que construí e que já produziu mais de 100 mil mudas de café.",
     specs: [["Produção", "Mais de 100 mil mudas"]],
-    img: "", fotos: [], link: "", tags: ["Agro"] },
-  { title: "Impressora 3D Alpha Beta (CoreXY)", year: "2023",
+    img: "image/projetos/viveiro.jpeg",
+    fotos: ["image/projetos/viveiro.jpeg"],
+    link: "",
+    tags: ["Agro"]
+  },
+  {
+    title: "Impressora 3D Alpha Beta (CoreXY)",
+    year: "2023",
     desc: "Impressora 3D CoreXY com design próprio, modelada no Fusion 360 e montada com Arduino Mega 2560 e controladora RAMPS 1.4.",
     specs: [["Tipo", "CoreXY"], ["Controle", "Arduino Mega 2560 e RAMPS 1.4"], ["Modelagem", "Fusion 360"]],
-    img: "image/projetos/3D Printer 1V.jpg", link: "3dPrinter.html", tags: ["Impressão 3D", "Eletrônica"] },
-  { title: "Impressora 3D Alpha V1", year: "2023",
+    img: "image/projetos/3D Printer 1V.jpg",
+    fotos: [],
+    link: "3dPrinter.html",
+    tags: ["Impressão 3D", "Eletrônica"]
+  },
+  {
+    title: "Impressora 3D Alpha V1",
+    year: "2023",
     desc: "Novo modelo criado para atualizar a impressora da versão Alpha Beta para a Alpha V1.",
-    img: "image/projetos/Alpha V1 Model3d.jpg", link: "3dPrinterV1.html", tags: ["Impressão 3D"] },
-  { title: "Gerador de QR Code criptografado",
+    img: "image/projetos/Alpha V1 Model3d.jpg",
+    fotos: [],
+    link: "3dPrinterV1.html",
+    tags: ["Impressão 3D"]
+  },
+  {
+    title: "Gerador de QR Code criptografado",
     desc: "Cria QR Codes criptografados e também faz a leitura e a descriptografia deles para uso geral.",
-    img: "image/projetos/QyrcodeCrip.png", link: "QrCode.html", tags: ["Software"] },
-  { title: "Rastreador veicular por GPRS, GSM e SMS",
+    img: "image/projetos/QyrcodeCrip.png",
+    fotos: [],
+    link: "QrCode.html",
+    tags: ["Software"]
+  },
+  {
+    title: "Rastreador veicular por GPRS, GSM e SMS",
     desc: "Um SMS enviado ao módulo SIM800L faz o dispositivo responder com a localização em latitude e longitude.",
     specs: [["Módulo", "SIM800L"], ["Comunicação", "GPRS, GSM e SMS"]],
-    img: "image/projetos/gprss.png", link: "Rastreador.html", tags: ["Eletrônica", "Software"] },
-  { title: "Paper Sound, rede social", year: "2019",
+    img: "image/projetos/gprss.png",
+    fotos: [],
+    link: "Rastreador.html",
+    tags: ["Eletrônica", "Software"]
+  },
+  {
+    title: "Paper Sound, rede social",
+    year: "2019",
     desc: "Projeto apresentado na PROJETE 2019, feira da ETE FMC. Feito com Júlio Nunes Avelar e Mateus Vinícius Dutra.",
-    img: "image/projetos/papersound.jpg", link: "Projete.html", tags: ["Software", "Feiras"] },
-  { title: "Vector, carro elétrico", year: "2018",
+    img: "image/projetos/papersound.jpg",
+    fotos: [],
+    link: "Projete.html",
+    tags: ["Software", "Feiras"]
+  },
+  {
+    title: "Vector, carro elétrico",
+    year: "2018",
     desc: "Projeto apresentado na FECETE 2018, feira da ETE FMC. Feito com Júlio Nunes Avelar e Mateus Vinícius Dutra.",
-    img: "image/projetos/car.png", link: "Fecete.html", tags: ["Eletrônica", "Feiras"] }
+    img: "image/projetos/car.png",
+    fotos: [],
+    link: "Fecete.html",
+    tags: ["Eletrônica", "Feiras"]
+  }
 ];
 
 const SKILLS = [
